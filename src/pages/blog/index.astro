@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-<BaseLayout title="Journal" description="Notes from the Cedar and Stone team on building and caring for gardens.">
+<BaseLayout title="Garden Journal: Building and Caring for Gardens" description="Notes from the Cedar and Stone team on building and caring for gardens.">
   <h1>Journal</h1>
   <ul>
     {posts.map((post) => <li><a href={`${base}/blog/${post.id}/`}>{post.data.title}</a></li>)}
