@@ -1,5 +1,5 @@
 ---
-title: "Laying a stone path"
+title: "Laying a Stone Path: Why the Base Matters"
 description: "What goes under a stone path, and why the base matters more than the stone."
 pubDate: 2026-11-14
 heroImage: /images/stone-path.png
