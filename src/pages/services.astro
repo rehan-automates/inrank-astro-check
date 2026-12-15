@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<BaseLayout title="Landscaping services in Ashford | Cedar and Stone">
+  <h1>Services</h1>
+  <img src={`${base}/images/stone-path.png`} alt="" />
+  <h2>Paths and patios</h2>
+  <p>We lay natural stone and reclaimed brick on a compacted sub-base that will not sink after the first winter. A typical garden path takes two days.</p>
+  <h2>Raised beds</h2>
+  <p>Oak sleeper beds, built to the height that suits you, filled with a screened loam and compost mix. See <a href={`${base}/blog/how-to-build-a-raised-bed/`}>how we build a raised bed</a>.</p>
+  <h2>Ponds</h2>
+  <p>Wildlife ponds with a shallow shelf, a deep section and native planting. They need very little maintenance after the first year.</p>
+</BaseLayout>

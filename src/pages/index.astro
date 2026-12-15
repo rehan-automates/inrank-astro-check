@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<BaseLayout title="Home">
+  <h1>Gardens that suit the way you live</h1>
+  <img src={`${base}/images/garden.png`} />
+  <p>Cedar and Stone designs and builds gardens in Ashford and the villages around it. We lay stone paths, build raised beds, dig ponds and plant borders that look good in every season.</p>
+  <p>Every job starts with a visit. We walk the plot with you, look at the soil and the light, and write down what you want the garden to do for your family before we draw anything.</p>
+  <p>See our <a href={`${base}/services/`}>services</a>, read the <a href={`${base}/blog/`}>journal</a> or <a href={`${base}/about/`}>meet the team</a>.</p>
+</BaseLayout>
