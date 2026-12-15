@@ -1,5 +1,5 @@
 ---
-title: "How to build a raised bed"
+title: "How to Build a Raised Bed: Frame and Filling"
 description: "A step-by-step guide to building an oak raised bed that lasts."
 pubDate: 2026-09-18
 heroImage: /images/raised-bed.png
